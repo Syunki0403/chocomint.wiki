@@ -1,0 +1,1 @@
+- [データベース設計](https://docs.google.com/spreadsheets/d/1xhZtufizhfS7Bc97wwA1pBwbapJqWu8stq7CcIYSH_o/edit#gid=0)
