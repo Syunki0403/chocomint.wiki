@@ -2,3 +2,4 @@
 * [Firebase](https://console.firebase.google.com/u/0/project/chocomint-c4a70/overview)
 * [データベース設計](https://docs.google.com/spreadsheets/d/1xhZtufizhfS7Bc97wwA1pBwbapJqWu8stq7CcIYSH_o/edit#gid=0)
 * [デザインカンプ](https://www.figma.com/file/XCXEpXl5U4NjXUCZk6GfyO/%E3%83%81%E3%83%A7%E3%82%B3%E3%83%9F%E3%83%B3%E3%83%88?node-id=101%3A5814)
+* [プロジェクト参考](https://github.com/gonta1026/manemagi_front)
